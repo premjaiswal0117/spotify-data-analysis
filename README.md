@@ -58,7 +58,7 @@ It combines \*\*data cleaning\*\* and \*\*advanced exploratory data analysis (ED
 
 4\. Outliers in duration and popularity can influence data interpretation.  
 
-5\. The correlation matrix helps identify which musical features most affect popularity.
+5\. Energy, loudness, and danceability are key features affecting popularity.
 
 
 
@@ -85,12 +85,13 @@ It combines \*\*data cleaning\*\* and \*\*advanced exploratory data analysis (ED
 
 
 \## 🧠 Skills Demonstrated
-\- Data Cleaning & Preprocessing
-\- Exploratory Data Analysis (EDA)
-\- Correlation Analysis
-\- Outlier Detection
-\- Data Visualization
-\- Insight Generation
+
+- Data Cleaning & Preprocessing
+- Exploratory Data Analysis (EDA)
+- Correlation Analysis
+- Outlier Detection
+- Data Visualization
+- Insight Generation
 
 
 

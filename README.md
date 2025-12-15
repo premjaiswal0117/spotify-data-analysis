@@ -84,6 +84,20 @@ It combines \*\*data cleaning\*\* and \*\*advanced exploratory data analysis (ED
 
 
 
+\## 🧠 Skills Demonstrated
+\- Data Cleaning & Preprocessing
+\- Exploratory Data Analysis (EDA)
+\- Correlation Analysis
+\- Outlier Detection
+\- Data Visualization
+\- Insight Generation
+
+
+
+---
+
+
+
 \## 📁 Files in This Repository
 
 | File Name | Description |

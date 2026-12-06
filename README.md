@@ -48,19 +48,15 @@ It combines \*\*data cleaning\*\* and \*\*advanced exploratory data analysis (ED
 
 
 
-\## 📊 Key Insights
+\## Run the notebooks
 
-1\. High-energy songs tend to have slightly higher average popularity.  
+1. Install the notebook dependencies with `python -m pip install jupyter pandas matplotlib seaborn`.
+2. Start Jupyter with `jupyter notebook` from the repository root.
+3. Open [Spotify Data Cleaning and Analysis](Spotify_Data_Cleaning_and_Analysis.ipynb) first for data checks, then [Spotify Advanced EDA and Insights](Spotify_Advanced_EDA_and_Insights.ipynb) for the visualizations and correlations. Both notebooks read `data.csv` directly from the linked dataset repository, so they can also run independently. A local copy is optional. To run offline, save that file in the repository root and replace the URL with `data.csv` in each notebook.
 
-2\. Danceability shows a moderate positive correlation with popularity.  
+## Key insights
 
-3\. Some artists consistently maintain high popularity across their tracks.  
-
-4\. Outliers in duration and popularity can influence data interpretation.  
-
-5\. Energy, loudness, and danceability are key features affecting popularity.
-
-
+In the [advanced notebook’s saved output](Spotify_Advanced_EDA_and_Insights.ipynb), popularity had Pearson correlations of **0.50 with energy**, **0.47 with loudness**, and **0.22 with danceability**. Track year had a stronger correlation (0.88), so these pairwise associations should be interpreted alongside the dataset’s time coverage. The saved correlation heatmap in the notebook shows the relationships across the numeric features.
 
 ---
 
